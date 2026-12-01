@@ -1,0 +1,31 @@
+event_id,timestamp,customer_id,name,event,action,priority,details
+bcf73c4d-5056-47f1-9ccc-ef3bda3468cf,2026-11-30T22:04:50+05:30,C002,Amit,Action Approved,Send personalized re-engagement reminder,Medium,Action Approved by user
+184ddd48-4281-4d70-8f9f-cb6c1feac346,2026-11-30T22:55:45+05:30,C002,Amit,Action Executed,Send personalized re-engagement reminder,Medium,Execution simulated. No real message was sent.
+c2f8db99-10a4-49fd-b5d6-5c132726ab41,2026-11-30T23:20:15+05:30,C001,Rahul,Action Rejected,Offer loyalty rewards and exclusive benefits,Medium,Action Rejected by user
+ae9b001d-dfdb-421c-b633-ab9df245ea21,2026-11-29T13:12:18+05:30,C003,Priya,Action Executed,Offer loyalty rewards and exclusive benefits,Medium,Execution simulated. No real message was sent.
+de9f0196-e027-4347-a465-8c12ccc6afde,2026-12-01T00:56:56+05:30,C004,Neha,Action Approved,Win-back campaign with special discount,High,Action Approved by user
+6b0940ab-8dd2-4a5d-8416-ccd3b01f8da3,2026-12-01T00:59:52+05:30,C004,Neha,Action Executed,Win-back campaign with special discount,High,Execution simulated. No real message was sent.
+a9acbcc8-d986-4de3-a9d6-c134a24c4edc,2026-12-01T01:12:15+05:30,C005,Rohit,Action Approved,Offer loyalty rewards and exclusive benefits,Medium,Action Approved by user
+7844f228-30b9-44d6-bd8c-073ddb015594,2026-12-01T01:14:39+05:30,C005,Rohit,Action Approved,Offer loyalty rewards and exclusive benefits,Medium,Action Approved by user
+f407baa6-2183-4e07-bbb4-38d1a8a458ce,2026-12-01T08:12:45+05:30,C011,Karan,Recommendation Generated,Offer loyalty rewards and exclusive benefits,Medium,Customer has made multiple purchases and has high spending.
+e1575c3b-e98c-4d3d-88d1-68da1095e7dc,2026-12-01T08:12:45+05:30,C012,Deepak,Recommendation Generated,Send personalized re-engagement reminder,Medium,Customer activity has declined recently.
+73a0ad53-2e21-4784-aab6-36330ceb2df7,2026-12-01T08:12:45+05:30,C013,Meena,Recommendation Generated,Win-back campaign with special discount,High,Customer has not purchased for more than 60 days.
+749d2f0f-7917-49f3-a113-ee1cf9a74091,2026-12-01T08:12:45+05:30,C014,Komal,Recommendation Generated,Offer a repeat purchase promotion,Low,Customer is active and can be encouraged to purchase again.
+d70b5add-b66f-4d9f-bb86-cf3fe087e2c7,2026-12-01T08:12:45+05:30,C015,Sandeep,Recommendation Generated,Win-back campaign with special discount,High,Customer has not purchased for more than 60 days.
+45a7960c-aea2-4f7a-8d06-e180947765a4,2026-12-01T08:12:45+05:30,C016,Pankaj,Recommendation Generated,Offer loyalty rewards and exclusive benefits,Medium,Customer has made multiple purchases and has high spending.
+ad426fa2-19b7-4042-a041-c8add7d52974,2026-12-01T08:12:45+05:30,C017,Shweta,Recommendation Generated,Send personalized re-engagement reminder,Medium,Customer activity has declined recently.
+ff5c8239-a0da-4052-9641-7a94616864e0,2026-12-01T08:12:45+05:30,C018,Manoj,Recommendation Generated,Win-back campaign with special discount,High,Customer has not purchased for more than 60 days.
+cbf50eeb-1f14-49e2-a058-8902bfd4ffa7,2026-12-01T08:12:45+05:30,C019,Nisha,Recommendation Generated,Offer a repeat purchase promotion,Low,Customer is active and can be encouraged to purchase again.
+716e9583-f3fb-4c16-a1b2-80602ca79099,2026-12-01T08:12:45+05:30,C020,Varun,Recommendation Generated,Send personalized re-engagement reminder,Medium,Customer activity has declined recently.
+5731126d-2a3a-4321-b2ac-c40cc576e7bd,2026-12-01T08:12:45+05:30,C021,Ankit,Recommendation Generated,Win-back campaign with special discount,High,Customer has not purchased for more than 60 days.
+3363fe07-8068-4282-a037-fed5933704d3,2026-12-01T08:12:45+05:30,C022,Ritu,Recommendation Generated,Offer loyalty rewards and exclusive benefits,Medium,Customer has made multiple purchases and has high spending.
+4f4552e9-d07c-4ab3-b2ab-978873223a1e,2026-12-01T08:12:45+05:30,C023,Gaurav,Recommendation Generated,Offer a repeat purchase promotion,Low,Customer is active and can be encouraged to purchase again.
+1e44c72f-4499-458e-9511-fc6d40dde6b6,2026-12-01T08:12:45+05:30,C024,Preeti,Recommendation Generated,Send personalized re-engagement reminder,Medium,Customer activity has declined recently.
+dfbd9d6f-5722-45dc-9f35-3716ce82e2ba,2026-12-01T08:12:45+05:30,C025,Ajay,Recommendation Generated,Win-back campaign with special discount,High,Customer has not purchased for more than 60 days.
+b5c3b8ac-4637-4876-aafb-2aeb96c81f78,2026-12-01T08:12:45+05:30,C026,Sonali,Recommendation Generated,Offer a repeat purchase promotion,Low,Customer is active and can be encouraged to purchase again.
+cc12cdf6-1aa7-4712-8679-409f8aafa218,2026-12-01T08:12:45+05:30,C027,Harish,Recommendation Generated,Send personalized re-engagement reminder,Medium,Customer activity has declined recently.
+a577ea17-1d24-4834-8641-70d4b70b48ca,2026-12-01T08:12:45+05:30,C028,Divya,Recommendation Generated,Win-back campaign with special discount,High,Customer has not purchased for more than 60 days.
+02316a10-8581-47a2-a3f1-527aaec6bf3a,2026-12-01T08:12:45+05:30,C029,Mohit,Recommendation Generated,Offer loyalty rewards and exclusive benefits,Medium,Customer has made multiple purchases and has high spending.
+ba667573-e2e0-44d5-9672-396cb5e014e7,2026-12-01T08:12:45+05:30,C030,Kavita,Recommendation Generated,Offer a repeat purchase promotion,Low,Customer is active and can be encouraged to purchase again.
+f461aac7-33d6-4a23-9382-d2d04a6f4512,2026-12-01T08:57:13+05:30,C011,Karan,Action Approved,Offer loyalty rewards and exclusive benefits,Medium,Action Approved by user
+1122250f-7fcc-4c32-9889-9ae3473348a7,2026-12-01T08:57:14+05:30,C011,Karan,Action Executed,Offer loyalty rewards and exclusive benefits,Medium,Execution simulated. No real message was sent.
