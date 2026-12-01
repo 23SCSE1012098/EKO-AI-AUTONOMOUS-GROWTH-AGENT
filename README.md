@@ -111,22 +111,27 @@ Examples:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd EKO-AI-AGENT
+git clone https://github.com/23SCSE1012098/EKO-AI-AUTONOMOUS-GROWTH-AGENT.git
+cd EKO-AI-AUTONOMOUS-GROWTH-AGENT
 ```
 
 ### 2. Start the Backend
 
+**Install dependencies:**
+
 ```bash
 python -m pip install fastapi uvicorn pandas
+```
+
+**Start the backend server:**
+
+```bash
 python -m uvicorn backend.api:app --reload
 ```
 
-Backend URL:
-http://127.0.0.1:8000
+Backend URL: http://127.0.0.1:8000
 
-API Documentation:
-http://127.0.0.1:8000/docs
+API Documentation: http://127.0.0.1:8000/docs
 
 ### 3. Start the Frontend
 
