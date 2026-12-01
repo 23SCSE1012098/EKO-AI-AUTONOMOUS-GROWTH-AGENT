@@ -16,7 +16,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
     "http://localhost:5173",
-    "https://eko-ai-autonomous-growth-agent.onrender.com"
+    "https://eko-ai-frontend.onrender.com"
 ],
     allow_credentials=True,
     allow_methods=["*"],
